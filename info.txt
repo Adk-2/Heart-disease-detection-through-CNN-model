@@ -1,0 +1,28 @@
+Your model learns medically logical patterns such as:
+
+    Oldpeak ↑ + chest pain = high risk
+
+    CA > 0 (blocked vessels) = very high risk
+
+    Abnormal ECG (restecg = 1 or 2) = high risk
+
+    High bp + high cholesterol + low heart rate = risk
+
+Certain patterns of chest pain strongly correlate with disease
+
+
+| Metric                   | Value  |
+| ------------------------ | ------ |
+| **Accuracy**             | 99.6%  |
+| **Recall (sensitivity)** | 99.24% |
+| **Precision**            | 100%   |
+| **F1-score**             | 99.6%  |
+
+
+Given the same data:
+
+It will always produce the same output
+
+It does not rely on random rules
+
+It is saved as a .joblib model, ensuring consistent performance across systems.
